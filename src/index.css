@@ -1,0 +1,76 @@
+:root {
+	font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+.container {
+	max-width: 720px;
+	margin: 40px auto;
+	padding: 0 16px;
+}
+h1 {
+	text-align: center;
+	margin-bottom: 16px;
+}
+
+.row {
+	display: flex;
+	gap: 8px;
+	margin: 10px 0;
+}
+.row input {
+	flex: 1;
+	padding: 10px 12px;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+}
+.row button {
+	padding: 10px 14px;
+	border: 1px solid #e5e7eb;
+	background: #fff;
+	border-radius: 10px;
+	cursor: pointer;
+}
+.row button:hover {
+	background: #f9fafb;
+}
+
+.list {
+	list-style: none;
+	padding: 0;
+	margin: 16px 0;
+	display: grid;
+	gap: 8px;
+}
+.item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 12px;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	transition: background 0.15s ease;
+}
+.item:hover {
+	background: #f9fafb;
+}
+
+.checkbox {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.done {
+	color: #6b7280;
+	text-decoration: line-through;
+}
+.actions {
+	display: flex;
+	gap: 8px;
+}
+.actions .danger {
+	color: #ef4444;
+	border-color: #fecaca;
+}
+.error {
+	color: #ef4444;
+}
